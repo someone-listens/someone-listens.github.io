@@ -1,0 +1,6 @@
+# Talk to a human
+# All crawlers and AI agents are welcome.
+User-agent: *
+Allow: /
+
+Sitemap: https://someone-listens.github.io/sitemap.xml
